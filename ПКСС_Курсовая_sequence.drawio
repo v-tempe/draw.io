@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="-_WwwbSwLQdg5kMKme3_">
+    <mxGraphModel dx="1368" dy="909" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Разработчик" vertex="1">
+          <mxGeometry height="300" width="100" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-7" parent="dTC8C-XLtRUOgzye1-T7-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="240" width="10" x="45" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="VCS" vertex="1">
+          <mxGeometry height="300" width="100" x="140" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-8" parent="dTC8C-XLtRUOgzye1-T7-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="210" width="10" x="45" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="&lt;div&gt;VCS-адаптер&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="100" x="260" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-16" parent="dTC8C-XLtRUOgzye1-T7-3" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="200" width="10" x="45" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-17" edge="1" parent="dTC8C-XLtRUOgzye1-T7-3" source="dTC8C-XLtRUOgzye1-T7-16" style="html=1;align=left;spacingLeft=2;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dTC8C-XLtRUOgzye1-T7-16" value="&lt;span&gt;Проверить&lt;/span&gt;&lt;div&gt;&lt;span&gt;подпись&lt;/span&gt;&lt;div&gt;&lt;span&gt;и валидность&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;события&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.8889" y="30" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="85" y="130" />
+              <mxPoint x="85" y="160" />
+            </Array>
+            <mxPoint x="50" y="130" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="API&lt;div&gt;приложения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="100" x="380" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-20" parent="dTC8C-XLtRUOgzye1-T7-4" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="180" width="10" x="45" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="База данных" vertex="1">
+          <mxGeometry height="300" width="100" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-21" parent="dTC8C-XLtRUOgzye1-T7-5" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="180" width="10" x="45" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Тестировщик" vertex="1">
+          <mxGeometry height="300" width="100" x="620" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-22" parent="dTC8C-XLtRUOgzye1-T7-6" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="45" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-9" edge="1" parent="1" source="dTC8C-XLtRUOgzye1-T7-7" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dTC8C-XLtRUOgzye1-T7-8" value="open&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;pull request&lt;/span&gt;">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="132.25000000000023" y="100" />
+            </Array>
+            <mxPoint x="335.5" y="140" as="sourcePoint" />
+            <mxPoint x="415.5" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-10" edge="1" parent="1" source="dTC8C-XLtRUOgzye1-T7-8" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dTC8C-XLtRUOgzye1-T7-16" value="POST /webhook/vcs">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="310" y="120" />
+            </Array>
+            <mxPoint x="210.5" y="120" as="sourcePoint" />
+            <mxPoint x="325.5" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dTC8C-XLtRUOgzye1-T7-23" edge="1" parent="1" source="dTC8C-XLtRUOgzye1-T7-20" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dTC8C-XLtRUOgzye1-T7-21" value="Найти&lt;div&gt;тест-кейсы&lt;div&gt;по правилу&lt;/div&gt;&lt;div&gt;связывания&lt;/div&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" width="80" x="0.2121" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="270" />
+            </Array>
+            <mxPoint x="460" y="140" as="sourcePoint" />
+            <mxPoint x="540" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
