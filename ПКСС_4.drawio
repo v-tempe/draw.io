@@ -124,7 +124,7 @@
             <mxPoint x="838" y="625" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="5dV-iE9UEc5SnZfKU4Yn-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Разработчик" vertex="1">
+        <mxCell id="5dV-iE9UEc5SnZfKU4Yn-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Аналитик" vertex="1">
           <mxGeometry height="60" width="30" x="740" y="235" as="geometry" />
         </mxCell>
         <mxCell id="5dV-iE9UEc5SnZfKU4Yn-5" edge="1" parent="1" source="5dV-iE9UEc5SnZfKU4Yn-3" style="endArrow=none;html=1;rounded=0;fontSize=14;" target="5dV-iE9UEc5SnZfKU4Yn-4" value="">
